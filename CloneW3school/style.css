@@ -1,0 +1,747 @@
+*{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+        overflow-x: hidden;
+        font-family:Arial, Helvetica, sans-serif;
+}
+body{
+      background-color: #282A36;
+}
+
+.upper-nav {
+    height: 8vh;
+    background-color: white;
+    width: 100%; 
+}
+
+.main-nav {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    background-color: white;
+    /* padding: 0 20px;  */
+}
+
+.left-nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    border-radius: 50px;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+}
+
+.right-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: nowrap; 
+}
+
+.upgrade {
+    background-color: rgb(238, 232, 232);
+    padding: 5px 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.sign-btn button {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #05AA6E;
+    color: white;
+    cursor: pointer;
+}
+
+
+.lower-nav{
+      height:4vh;
+      width: 100vw;
+      color: white;
+      position: absolute;
+      top: 8%;
+}
+.items ul
+{
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      padding-top: 5px;
+}
+.items ul li{
+list-style: none;
+cursor: pointer;
+}
+
+.learn-code{
+      
+       height:70vh;
+       color: white;
+      width: 100vw;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+}
+.learn-code .learn-code-content{
+      margin: 30px auto;
+      width: 70%;
+      height: 70%;
+      align-content: center;
+      text-align: center;
+   
+}
+.learn-code .learn-code-content h1{
+      font-size: 4em;
+      margin-bottom: 30px;
+
+}
+.learn-code .learn-code-content p{
+      font-size: 1.5em;
+       margin-bottom: 30px;
+       color: #F8F6A6;
+
+}
+.learn-code .learn-code-content a{
+      color: white;
+      font-size: 1.2em;
+}
+.search-box-codearea{
+      display: flex;
+      width: 30%;
+      margin: 20px auto;
+      /* justify-content: space-between; */
+      align-items: center;
+      background-color: rgb(251, 248, 248);
+      height: 10%;
+      border-radius: 20px;
+     
+}
+.search-box-codearea .code-search-bar{
+      width: 80%;
+}
+.search-box-codearea .code-search-bar input{
+      outline: none;
+      border: none;
+      background-color: transparent;
+}
+.search-box-codearea .code-search-icon{
+      height: 100%;
+      width: 30%;
+      background-color: green;
+     align-content: center;
+     border-top-right-radius: 20px;
+     border-bottom-right-radius: 20px;
+}
+.html {
+      width: 100vw;
+      background-color: #D9EDE1;
+}
+.html .content{
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      padding: 50px;
+      text-align: center;
+}
+.html .content .text-content h1{
+
+      font-size: 4em;
+}
+.html .content .text-content p{
+      margin: 20px 0;
+      font-size: 24px;
+}
+.html .content .text-content .btns{
+      display: flex;
+      flex-direction: column;
+      align-items: center;  
+}
+.html .content .text-content .btns .green{
+      background-color: #04A96D;
+      color: white;
+}
+.html .content .text-content .btns .yellow{
+      background-color: #FFF4A4;
+}
+.html .content .text-content .btns .black{
+      background-color: #282A36;
+      color: white;
+      }
+.html .content .text-content .btns .pink{
+      background-color: #FFC0C8;
+}
+.html .content .text-content .btns button{
+     width: 180px;
+     height: 35px;
+     margin-bottom: 20px;
+     border-radius: 20px;
+     font-size: 18px;
+     border: none;
+}
+
+.css {
+      width: 100vw;
+      background-color: #FFF4A4;
+}
+.css .content{
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      padding: 50px;
+      text-align: center;
+}
+.css .content .text-content h1{
+
+      font-size: 4em;
+}
+.css .content .text-content p{
+      margin: 20px 0;
+      font-size: 24px;
+}
+.css .content .text-content .btns{
+      display: flex;
+      flex-direction: column;
+      align-items: center;  
+}
+.css .content .text-content .btns .green{
+      background-color: #04A96D;
+      color: white;
+}
+.css .content .text-content .btns .black{
+      background-color: #282A36;
+      color: white;
+      }
+.css .content .text-content .btns .pink{
+      background-color: #FFC0C8;
+}
+.css .content .text-content .btns button{
+     width: 180px;
+     height: 35px;
+     margin-bottom: 20px;
+     border-radius: 20px;
+     font-size: 18px;
+     border: none;
+}
+
+.js {
+      width: 100vw;
+}
+.js .content{
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      padding: 50px;
+      text-align: center;
+}
+.js .content .text-content h1{
+
+      font-size: 4em;
+      color: white;
+}
+.js .content .text-content p{
+      margin: 20px 0;
+      font-size: 24px;
+      color: white;
+}
+.js .content .text-content .btns{
+      display: flex;
+      flex-direction: column;
+      align-items: center;  
+}
+.js .content .text-content .btns .green{
+      background-color: #04A96D;
+      color: black;
+}
+.js .content .text-content .btns .black{
+      background-color: #f6f7fa;
+      color: black;
+      }
+.js .content .text-content .btns .pink{
+      background-color: #FFC0C8;
+}
+.js .content .text-content .btns button{
+     width: 180px;
+     height: 35px;
+     margin-bottom: 20px;
+     border-radius: 20px;
+     font-size: 18px;
+     border: none;
+}
+
+.py {
+      width: 100vw;
+      background-color: #F4ECEA;
+}
+.py .content{
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      padding: 50px;
+      text-align: center;
+}
+.py .content .text-content h1{
+
+      font-size: 4em;
+}
+.py .content .text-content p{
+      margin: 20px 0;
+      font-size: 24px;
+}
+.py .content .text-content .btns{
+      display: flex;
+      flex-direction: column;
+      align-items: center;  
+}
+.py .content .text-content .btns .green{
+      background-color: #04A96D;
+}
+.py .content .text-content .btns .black{
+      background-color: #282A36;
+      color: white;
+      }
+.py .content .text-content .btns .pink{
+      background-color: #FFC0C8;
+}
+.py .content .text-content .btns button{
+     width: 180px;
+     height: 35px;
+     margin-bottom: 20px;
+     border-radius: 20px;
+     font-size: 18px;
+     border: none;
+}
+.sql {
+      width: 100vw;
+      background-color: #96D4D3;
+}
+.sql .content{
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      padding: 50px;
+      text-align: center;
+}
+.sql .content .text-content h1{
+
+      font-size: 4em;
+}
+.sql .content .text-content p{
+      margin: 20px 0;
+      font-size: 24px;
+}
+.sql .content .text-content .btns{
+      display: flex;
+      flex-direction: column;
+      align-items: center;  
+}
+.sql .content .text-content .btns .green{
+      background-color: #04A96D;
+}
+.sql .content .text-content .btns .black{
+      background-color: #282A36;
+      color: white;
+      }
+.sql .content .text-content .btns .pink{
+      background-color: #FFC0C8;
+}
+.sql .content .text-content .btns button{
+     width: 180px;
+     height: 35px;
+     margin-bottom: 20px;
+     border-radius: 20px;
+     font-size: 18px;
+     border: none;
+
+}
+.learning,.skill{
+      width: 100%;
+      margin-top: 20px ;
+      padding-top: 20px;
+}
+.learning .two,.four{
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      text-align: center;
+}
+.learning .two .size{
+      width: 40%;
+      height: 30%;
+      margin-bottom: 40px;
+      /* background-color: red; */
+      align-content: center;
+}
+.learning .two .size h1,p,button{
+      margin: 20px;
+}
+.learning .two .size h1{
+      font-size: 2em;
+}
+.learning .two .size p{
+      font-size: 1.2em;
+}
+.learning .two .size button{
+      width: 150px;
+      height: 40px;
+      border-radius: 30px;
+      background-color: #282A36;
+      color: white;
+}
+.learning .two .css{
+      background-color: #96D4D3;
+}
+.learning .two .bootstrap
+{
+background-color: #E8E9EB;
+}
+.learning .two .java{
+background-color: #F4ECEA;
+}
+.learning .two .cpp{
+background-color: #D9EDE1;
+}
+.learning .two .php{
+background-color: #FFC0C8;
+}
+.learning .two .jquery{
+      background-color: #FFF4A4;
+
+}
+.learning .two .c,.cs{
+       width: 40%;
+      height: 15%;
+      background-color: red;
+      align-content: center;
+}
+.learning .small{
+      margin-top: 40px;
+      margin-bottom: 20px;
+}
+.learning .two .c{
+      background-color: #EAB1B8;
+}
+.learning .two .cs{
+      background-color: #EAE098;
+}
+.skill .four{
+      display: flex;
+      justify-content: space-between;
+      gap: 50px;
+      width: 87%;
+      height: 50%;
+      margin: 20px auto;
+}
+.skill .four .bfour{
+      width: 20%;
+      height: 70px;
+      align-content: center;
+      font-weight:700;
+}
+.skill .four .r,.vue,.rwd,.cyber,.ai{
+      background-color: #DFDAD7;
+}
+.skill .four .kotlin,.mysql,.graphics,.colors,.rust{
+      background-color: #C7DBD0;
+}
+.skill .four .node,.xml,.svg,.git,.spaces,.excel{
+      background-color: #8BC3C4;
+}
+.skill .four .sass,.Canvas,.matplotlib,.speed,.react,.machine{
+      background-color: #EAB1B8;
+}
+.skill .four .json,.icon,.ras,.numpy,.howto,.dsa{
+      background-color: #EAE098;
+}
+.skill .four .excel,.dsa,.ai,.machine{
+      width: 47%;
+       height: 70px;
+        align-content: center;
+      font-weight:700;
+}
+.dsa,.ai,.machine{
+      width: 47% !important;
+}
+.log-in{
+      background-color: #D8ECE0;
+}
+.log-in .log-in-content,.code-editor .code-editor-content{
+      text-align: center;
+      margin-top: 50px;
+}
+.log-in .log-in-content h1,.code-editor .code-editor-content h1{
+      font-size: 3em;
+    
+}
+.log-in .log-in-content img{
+      width: 50%;
+}
+.log-in .log-in-content button{
+      width: 200px;
+      height: 40px;
+      border-radius: 30px;
+      background-color: #04A96D;
+      border: none;
+      color: white;
+}
+.code-editor .code-editor-content{
+      color: white;
+      margin: 30px auto;
+}
+.code-editor .code-editor-content .buttons{
+      width: 65%;
+      text-align: left;
+      margin: 0 auto;
+}
+
+.code-editor .code-editor-content .buttons .yellow{
+background-color: #FFF4A4;
+color: black;
+ width: 40%;
+  height: 30px;
+  padding: 5px;
+  border-radius: 5px;
+}
+.code-editor .code-editor-content .buttons .green{
+background-color: #04A96D;
+ width: 30%;
+ height: 30px;
+ padding: 5px;
+border-radius: 5px;
+}
+.school-spaces{
+      width: 100vw;
+      height: 90vh;
+       background-color: #fff;
+     
+}
+.school-spaces .school-spaces-content {
+      text-align: center;
+        margin-top: 50px;
+     
+}
+.school-spaces .school-spaces-content h1{
+      font-size: 2em;
+}
+.school-spaces .school-spaces-content p{
+      font-weight: 700;
+}
+.school-spaces .school-spaces-content p a{
+      color: #04A96D;
+}
+.school-spaces .school-spaces-content button{
+      height: 30px;
+      width: 200px;
+      border-radius: 30px;
+      background-color:#04A96D;
+      border: none;
+      color: white;
+      font-weight: 500;
+}
+
+.plus-user{
+      width: 100vw;
+      height: 70vh;
+}
+.plus-user .plus-user-content{
+ text-align: center;
+ margin-top: 50px;
+ color: white;
+}
+.plus-user .plus-user-content h1{
+      font-size: 2em;
+}
+.plus-user .plus-user-content .orange{
+      color: rgb(173, 118, 15);
+}
+.plus-user .plus-user-content .check{
+      text-align: left;
+      width: 20%;
+      margin: 0 auto;
+}
+.plus-user .plus-user-content button{
+      width: 200px;
+      height: 30px;
+      background-color: #04A96D;
+      border-radius: 30px;
+      color: white;
+      border: none;
+}
+.teacher{
+      width: 100vw;
+      height: 70vh;
+
+}
+.teacher .main-teacher{
+      width: 100%;
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      margin-top: 50px;
+      color: white;
+
+}
+.teacher .main-teacher .teacher-image img{
+      width: 30vw;
+}
+.teacher .main-teacher .teacher-content button{
+      width: 200px;
+      height: 30px;
+      border-radius: 30px;
+      border: none;
+      background-color: #04A96D;
+      color: white;
+} 
+.teacher .main-teacher .teacher-content h1{
+      font-size: 3em;
+}
+.color-picker{
+      background-color: white;
+      width: 100vw;
+}
+ .color-picker .content-color-picker{
+      width: 90vw;
+      margin: 50px auto;
+      text-align: center;
+ }
+ .color-picker .content-color-picker h1{
+      font-size: 2em;
+ }
+ .color-picker .content-color-picker p{
+      font-weight: 500;
+ }
+ .code-game{
+      width: 100vw;
+      background-color: #96D4D3;
+ }
+  .code-game .code-game-content {
+      width: 90%;
+       margin: 50px auto;
+      text-align: center;
+  }
+  .code-game .code-game-content button{
+       width: 200px;
+      height: 30px;
+      border-radius: 30px;
+      border: none;
+      background-color:#282A36 ;
+      color: white;
+  }
+  .web-template{
+      width: 100vw;
+      background-color: #E8E9EB;
+  }
+  .web-template .web-tamplate-content{
+      width: 90%;
+      margin: 50px auto;
+      text-align: center;
+  }
+  .web-template .web-tamplate-content img{
+      width: 50%;
+  }
+    .web-template .web-tamplate-content h1{
+      font-size: 3em;
+    }
+  .web-template .web-tamplate-content button{
+      width: 500px;
+      height: 30px;
+      border-radius: 30px;
+      border: none;
+      background-color:#282A36 ;
+      color: white;
+  }
+  .career
+  {
+      width: 100vw; 
+      height: 300px;
+      position: relative;
+  }
+  .career .career-content{
+width: 80%;
+margin: 30px auto;
+
+
+  }
+    .career .career-content .one{
+      font-size: 3em;
+      color: #FFBFC9;
+    }
+     .career .career-content .two{
+      font-size: 2em;
+      color: #FFBFC9;
+    }
+    .career .career-content button{
+       width:200px;
+      height: 40px;
+      border-radius: 30px;
+      border: none;
+      background-color:#04A96D ;
+      color: white;
+    }
+#circle{
+      width: 150px;
+      position: relative;
+      
+}
+.screen{
+      width: 100vw;
+      /* height: 500px; */
+      background-color: white;
+}
+.screen .screen-content h1{
+      font-size: 2em;
+}
+.screen .screen-content{
+      width: 80%;
+      margin: 30px auto;
+      text-align: center;
+}
+.footer{
+      width: 100vw;
+}
+.footer .footer-nav,.footer-topics{
+      width: 80%;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      text-align: center;
+}
+.footer .footer-nav h1{
+        color: rgb(168, 162, 162);
+}
+.footer .footer-nav p{
+      color: rgb(184, 184, 62);
+}
+.footer .footer-topics p{
+      margin: 2px;
+       color: rgb(168, 162, 162);
+}
+.footer .footer-topics h2{
+      margin: 20px 0;
+       color: rgb(168, 162, 162);
+}
+.footer .footer-logo{
+      width: 80%;
+       margin: 30px auto;
+       text-align: center;
+}
+.footer .footer-logo h3{
+      margin:30px 0 0 0;
+       color: rgb(168, 162, 162);
+}
+.footer .footer-logo p{
+      margin: 2px;
+      color: rgb(168, 162, 162);
+}
